@@ -4,7 +4,7 @@ my computer science portfolio
 Hello! My name is Sheema Falak. I am a Computer Science student interested in programming and software development. I am learning Java, Python and web development. This repository showcases my technical skills, learning progress, interests and career goals.
 
 ## Skills
-Learning Java and Python
+Learning Java and Python, with a focus on problem-solving.
 
 ## Interests
 Interested in software development and technology
