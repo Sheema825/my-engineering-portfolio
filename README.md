@@ -10,4 +10,4 @@ Learning Java and Python, with a focus on problem-solving.
 Interested in web development, software development and new technologies.
 
 ## Career Goal
-Goal: Become a successful software engineer
+My goal is to become a skilled software engineer and develop useful applications.
