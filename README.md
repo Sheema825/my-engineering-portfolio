@@ -7,7 +7,7 @@ Hello! My name is Sheema Falak. I am a Computer Science student interested in pr
 Learning Java and Python, with a focus on problem-solving.
 
 ## Interests
-Interested in software development and technology
+Interested in web development, software development and new technologies.
 
 ## Career Goal
 Goal: Become a successful software engineer
