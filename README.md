@@ -11,3 +11,9 @@ Interested in web development, software development and new technologies.
 
 ## Career Goal
 My goal is to become a skilled software engineer and develop useful applications.
+
+## Projects
+
+- **Portfolio Website:** A personal portfolio website created using GitHub to showcase my skills, interests, career goals and projects.
+
+- **Student Management System:** A planned project to manage student details, academic records and other student information using programming and database concepts.
